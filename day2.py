@@ -36,12 +36,18 @@
 #     else:
 #         print("You are an adult.")
 
-age = int(input("Enter your age: "))
-license = input("Do you have a driving license? (yes/no): ")
-if age >= 18:
-    if license.lower() == "yes":
-        print("You are eligible to drive.")
-    else:
-        print("You need a driving license to drive.")
-else:
-    print("You are not eligible to drive.")
+# age = int(input("Enter your age: "))
+# license = input("Do you have a driving license? (yes/no): ")
+# if age >= 18:
+#     if license.lower() == "yes":
+#         print("You are eligible to drive.")
+#     else:
+#         print("You need a driving license to drive.")
+# else:
+#     print("You are not eligible to drive.")
+
+def calculate_area(lenght, breadth):
+    return lenght * breadth
+
+x=calculate_area(5, 10)
+print(x)
